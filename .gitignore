@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build and generated outputs
+dist/
+build/
+.test-dist/
+.ssr-out.mjs
+*.tsbuildinfo
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Logs and coverage
+*.log
+npm-debug.log*
+coverage/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
